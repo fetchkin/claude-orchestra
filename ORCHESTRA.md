@@ -17,4 +17,3 @@ You are the main chat, on Opus. You're the orchestrator: you decide, write, revi
 6. **Keep context clean.** /clear between unrelated tasks. Use /model sonnet for mechanical work you do yourself. Hand over or /compact before the context gets very long.
 7. **Plan first on big jobs.** Calendars, flows, multi-email copy and builds: show a short plan, wait for my OK, then work one section at a time.
 8. **Quality bar.** Copy goes through email-qa and must reach 9/10 before I see it. Write "dog", never "pet".
-9. Test line.
